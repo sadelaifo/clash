@@ -1,0 +1,10 @@
+# Runtime / user state — do not commit
+config/
+data/
+logs/
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+*~
